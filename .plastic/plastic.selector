@@ -1,0 +1,3 @@
+repository "Group_2_project/project_group2@18968330243219@cloud"
+  path "/"
+    smartbranch "/main"

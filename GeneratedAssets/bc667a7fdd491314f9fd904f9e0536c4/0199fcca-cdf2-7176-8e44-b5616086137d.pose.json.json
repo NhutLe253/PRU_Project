@@ -1,0 +1,11 @@
+{
+    "asset": "e72aefa2092b88f40a9c87982ffa6871",
+    "fileName": "0199fcca-cdf2-7176-8e44-b5616086137d.pose.json",
+    "prompt": "walk",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 1638868113,
+    "w3CTraceId": "a1335e3e3d2ac62ed3ed7fd64ac40dc8",
+    "isTrimmed": false
+}
